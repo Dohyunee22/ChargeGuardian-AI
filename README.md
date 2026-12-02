@@ -1,5 +1,67 @@
 # ChargeGuardian AI
 
+## Latest Implementation — Audited Edition v0.3.1
+
+**December 2, 2026 | Native Android Automotive Research Prototype**
+
+The original November 2026 technical proposal has been
+extended into a modular software research prototype.
+
+This section supersedes earlier implementation-status
+descriptions for the latest release.
+
+### Engineering Deliverables
+
+| Component | Implementation |
+|---|---|
+| Android UI | Kotlin and Jetpack Compose source |
+| Recommendation | Independent Kotlin domain engine |
+| Energy modeling | Arrival SoC and fallback reachability |
+| Data validation | Strict input and observation checks |
+| State management | Revision-bound state transitions |
+| Backend | FastAPI simulation contract |
+| Research | Synthetic availability prediction experiment |
+| Verification | Automated checks and integrity manifests |
+
+### Recorded Validation Results
+
+| Verification | Result |
+|---|---:|
+| Kotlin core check groups | 52/52 PASS |
+| API contract tests | 26/26 PASS |
+| Independent reference comparisons | 600 |
+| API boundary combinations | 120 |
+| Release manifest entries | 43/43 PASS |
+
+### Latest Application Source
+
+- [Android Engineering Edition](pleos-app-v0.3.1/)
+- [Application Documentation](pleos-app-v0.3.1/README.md)
+- [System Architecture](pleos-app-v0.3.1/docs/ARCHITECTURE.md)
+- [Algorithms](pleos-app-v0.3.1/docs/ALGORITHMS.md)
+- [API Contract](pleos-app-v0.3.1/docs/API_CONTRACT.md)
+- [AI Research](pleos-app-v0.3.1/docs/AI_RESEARCH.md)
+- [Requirements Traceability](pleos-app-v0.3.1/docs/REQUIREMENTS_TRACEABILITY.md)
+- [Release Audit](pleos-app-v0.3.1/docs/RELEASE_AUDIT.md)
+- [Supplemental Audit](pleos-app-v0.3.1/docs/SUPPLEMENTAL_AUDIT.md)
+- [Core Test Results](pleos-app-v0.3.1/validation/CORE_RESULTS.txt)
+- [API Test Results](pleos-app-v0.3.1/validation/API_RESULTS.txt)
+- [Development History](pleos-app-v0.3.1/docs/CHANGELOG.md)
+
+### Implementation Scope
+
+This release is a simulation-only research prototype.
+
+Android APK compilation, Pleos SDK integration,
+emulator acceptance testing and actual vehicle
+validation remain pending.
+
+No production AI prediction accuracy, real driving
+safety or charging availability guarantee is claimed.
+
+---
+
+
 
 ## Pleos Connect Android Application
 

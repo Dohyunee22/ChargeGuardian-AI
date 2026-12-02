@@ -1,0 +1,17 @@
+{
+  "source": "SYNTHETIC_ONLY",
+  "seed": 20261202,
+  "train_n": 1399,
+  "test_n": 600,
+  "persistence": {
+    "n": 600,
+    "brier": 0.32,
+    "accuracy": 0.68
+  },
+  "transition_baseline": {
+    "n": 600,
+    "brier": 0.20169758857067935,
+    "accuracy": 0.6983333333333334
+  }
+}
+PASS: chronological split, deterministic synthetic data, metric bounds

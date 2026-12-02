@@ -1,0 +1,31 @@
+test_all_events (backend.test_api.ContractChecks.test_all_events) ... ok
+test_body_limit_and_media_type (backend.test_api.ContractChecks.test_body_limit_and_media_type) ... ok
+test_busy (backend.test_api.ContractChecks.test_busy) ... ok
+test_chunked_limit (backend.test_api.ContractChecks.test_chunked_limit) ... ok
+test_contract_semantic_corruption (backend.test_api.ContractChecks.test_contract_semantic_corruption) ... ok
+test_declared_body_length (backend.test_api.ContractChecks.test_declared_body_length) ... ok
+test_event (backend.test_api.ContractChecks.test_event) ... ok
+test_example (backend.test_api.ContractChecks.test_example) ... ok
+test_health (backend.test_api.ContractChecks.test_health) ... ok
+test_invalid_empty_fixture_accounting (backend.test_api.ContractChecks.test_invalid_empty_fixture_accounting) ... ok
+test_invalid_engine_payload (backend.test_api.ContractChecks.test_invalid_engine_payload) ... ok
+test_invalid_nested_engine_result (backend.test_api.ContractChecks.test_invalid_nested_engine_result) ... ok
+test_invalid_source (backend.test_api.ContractChecks.test_invalid_source) ... ok
+test_missing_location (backend.test_api.ContractChecks.test_missing_location) ... ok
+test_occupied (backend.test_api.ContractChecks.test_occupied) ... ok
+test_outage (backend.test_api.ContractChecks.test_outage) ... ok
+test_process_failure_and_duplicate_response_key (backend.test_api.ContractChecks.test_process_failure_and_duplicate_response_key) ... ok
+test_range (backend.test_api.ContractChecks.test_range) ... ok
+test_raw_invalid_json (backend.test_api.ContractChecks.test_raw_invalid_json) ... ok
+test_real_capacity_contention_and_recovery (backend.test_api.ContractChecks.test_real_capacity_contention_and_recovery) ... ok
+test_receive_timeout (backend.test_api.ContractChecks.test_receive_timeout) ... ok
+test_strict_inputs (backend.test_api.ContractChecks.test_strict_inputs) ... ok
+test_thresholds_all_events (backend.test_api.ContractChecks.test_thresholds_all_events) ... ok
+test_timeout_releases_slot (backend.test_api.ContractChecks.test_timeout_releases_slot) ... ok
+test_unavailable (backend.test_api.ContractChecks.test_unavailable) ... ok
+test_utf8_and_overflow_inputs (backend.test_api.ContractChecks.test_utf8_and_overflow_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 12.825s
+
+OK
