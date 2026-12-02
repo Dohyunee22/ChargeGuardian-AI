@@ -1,5 +1,32 @@
 # ChargeGuardian AI
 
+
+## Pleos Connect Android Application
+
+**New implementation milestone — December 2, 2026**
+
+The repository now includes a native Android
+prototype based on Kotlin and Jetpack Compose.
+
+- Independent Kotlin recommendation engine
+- Simulated vehicle and charger data
+- Battery energy estimation
+- Fallback-aware charging evaluation
+- Six simulation event modes
+- Fourteen passing core test groups
+
+[Android Application Source](pleos-app/)
+
+[Application Documentation](pleos-app/README.md)
+
+[Core Validation Results](pleos-app/validation/CORE_RESULTS.txt)
+
+The Android build and Pleos emulator integration
+remain pending. No live vehicle or trained AI
+model is included.
+
+
+
 ### Intelligent EV Charging Decision Support
 
 ![Domain](https://img.shields.io/badge/Domain-Automotive_Software-143C43)

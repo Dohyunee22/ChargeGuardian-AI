@@ -1,0 +1,7 @@
+# Design and integration boundaries
+
+The core module exposes `ScenarioProvider`, `Vehicle`, `Station`, `Leg`, `Scenario` and `Engine`. `MockProvider` is the only implementation; no location or network data is collected. `Engine.evaluate` filters compatibility, access, validity, energy reserve and known faults. Stale, unknown or occupied candidates cannot become the primary recommendation. Fallbacks require a separate synthetic directed leg, fresh available status, compatible units and estimated reserve. Ranking is deterministic by qualitative risk, fallback presence, travel time and ID. Unknown access is excluded. Duplicate IDs or legs reject the fixture. Model defaults and thresholds are illustrative, not operational guidance.
+
+The Compose UI consumes immutable results and recomputes on mock event or SoC changes; the decision audit reports exclusions and explanations. No platform service is accessed. The manifest does not mark the app as distraction optimized. A real vehicle integration would require authorized SDK access, an appropriate data-provider implementation, verified permissions, actual interface contracts, platform review and parked/driving restrictions. Neither SDK code nor credentials nor vehicle control are included. No automatic navigation action exists.
+
+Original design extensions (FastAPI, public data normalization, persistent history and calibrated arrival-availability ML) remain future work. No fabricated SDK methods or credentials are shipped. Actual screen dimensions should be recorded after the first emulator run.

@@ -1,0 +1,15 @@
+PASS: report energy example
+PASS: primary and fallback
+PASS: connector and access filtering
+PASS: occupied primary
+PASS: stale observation
+PASS: offline suppresses recommendations
+PASS: missing vehicle
+PASS: no fallback
+PASS: low SOC
+PASS: invalid numeric inputs
+PASS: duplicate fixture identity
+PASS: repeatable ordering
+PASS: boundary reserve inclusive
+PASS: unknown status not promoted
+ALL 14 CORE CHECK GROUPS PASSED
