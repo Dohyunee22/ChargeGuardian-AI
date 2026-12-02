@@ -1,5 +1,39 @@
 # ChargeGuardian AI
 
+## Latest Research — Resilience Lab
+
+An extension of the ChargeGuardian AI project
+focused on common-domain failure analysis,
+fallback resilience and reproducible simulation.
+
+### Engineering Scope
+
+- Common-domain failure modeling
+- Directed graph resilience evaluation
+- Explicit uncovered scenario analysis
+- Independent reference-model comparison
+- Deterministic regression tests
+- Public automotive feature comparison
+
+### Validation
+
+- 11 new resilience tests passed
+- 300 seeded reference comparison cases
+- 100-node and 9,900-edge synthetic graph
+- 50 SHA-256 manifest entries verified
+
+### Source and Documentation
+
+- [Complete implementation](pleos-resilience-lab/)
+- [Technical documentation](pleos-resilience-lab/README.md)
+- [Research methodology](pleos-resilience-lab/docs/RESILIENCE_RESEARCH.md)
+- [Validation results](pleos-resilience-lab/validation/RESILIENCE_RESULTS.txt)
+
+This is an offline research extension.
+No real vehicle integration or production
+safety guarantee is claimed.
+
+
 ## Latest Implementation — Audited Edition v0.3.1
 
 **December 2, 2026 | Native Android Automotive Research Prototype**
