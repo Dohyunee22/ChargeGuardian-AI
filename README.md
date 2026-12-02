@@ -1,0 +1,328 @@
+# ChargeGuardian AI
+
+### Intelligent EV Charging Decision Support
+
+![Domain](https://img.shields.io/badge/Domain-Automotive_Software-143C43)
+![Architecture](https://img.shields.io/badge/Architecture-Modular-168D88)
+![Python](https://img.shields.io/badge/Planned_Backend-Python_FastAPI-3776AB)
+![Kotlin](https://img.shields.io/badge/Planned_App-Kotlin-7F52FF)
+![AI](https://img.shields.io/badge/AI-Model_Design-168D88)
+![Status](https://img.shields.io/badge/Status-Technical_Design-D4A017)
+
+> An EV charging decision-support system designed
+> to evaluate charging risk, battery reachability,
+> and alternative charging routes.
+
+## 01. Project Overview
+
+ChargeGuardian AI is an independent automotive
+software design project.
+
+The project was prepared in November 2026
+for a Hyundai Motor Group vehicle application
+development competition.
+
+Its purpose is to support EV drivers by combining
+vehicle battery information, charging infrastructure
+data, estimated travel energy, and uncertainty-aware
+charging recommendations.
+
+The principal design concept is to evaluate not
+only whether a vehicle can reach a charging station,
+but also whether an alternative station remains
+reachable if the primary charging attempt fails.
+
+## 02. Project Information
+
+| Category | Description |
+|---|---|
+| Project | ChargeGuardian AI |
+| Date | November 15, 2026 |
+| Development type | Independent project |
+| Role | Planning and system design |
+| Domain | Automotive software and EV charging |
+| Platform target | Pleos Connect |
+| Planned frontend | Kotlin / Jetpack Compose |
+| Planned backend | Python / FastAPI |
+| Planned AI | Statistical models / LightGBM |
+| Current status | Technical design and validation planning |
+
+## 03. Problem Definition
+
+Charging station availability can change between
+the time of search and the time of arrival.
+
+A station that appears available may become occupied
+or unavailable before the driver arrives.
+
+Furthermore, distance alone does not determine
+whether a charging station is suitable.
+
+The proposed system considers:
+
+- Battery state of charge.
+- Estimated route energy consumption.
+- Charger compatibility.
+- Operating and accessibility conditions.
+- Charger status and observation freshness.
+- Alternative charging station reachability.
+- Uncertainty in external data.
+
+## 04. Core Design Principles
+
+### Arrival-Aware Availability
+
+Evaluate charging availability in the context
+of the expected arrival time.
+
+### Fallback-Aware Routing
+
+Evaluate whether another charging station remains
+reachable if the primary charging attempt fails.
+
+### Context-Aware Replanning
+
+Reassess recommendations when vehicle conditions
+or charging infrastructure observations change.
+
+### Evidence-Aware Explanation
+
+Distinguish observed information, estimated values,
+simulation inputs, and unknown data.
+
+## 05. Proposed System Architecture
+
+```mermaid
+flowchart TD
+    V[Vehicle Data Provider] --> A[Data Integration]
+    S[Charging Infrastructure Provider] --> A
+    M[Mock Data Providers] --> A
+    A --> N[Validation and Normalization]
+    N --> F[Eligibility Filter]
+    F --> E[Energy Estimator]
+    E --> R[Risk Engine]
+    R --> B[Fallback Evaluation]
+    B --> Q[Recommendation Engine]
+    Q --> U[Automotive UI]
+    U --> P[Navigation Adapter]
+    S --> D[Observation Storage]
+    D --> R
+    U --> C[Context Reassessment]
+    C --> Q
+```
+
+## 06. Planned Technology Stack
+
+| Layer | Technology |
+|---|---|
+| Automotive application | Kotlin |
+| User interface | Jetpack Compose |
+| Vehicle information | Pleos Vehicle SDK |
+| Location | FusedLocation SDK / Mock |
+| Navigation | NaviHelper SDK |
+| Voice guidance | TextToSpeech SDK, subject to support |
+| Backend | Python FastAPI |
+| Initial storage | JSON / SQLite |
+| Extended storage | PostgreSQL |
+| Data processing | Pandas |
+| Statistical learning | scikit-learn |
+| Future prediction | LightGBM |
+| Version control | Git / GitHub |
+
+The listed SDKs and frameworks represent
+the planned development architecture.
+
+Actual vehicle integration and API support
+remain subject to verification.
+
+## 07. Recommendation Engine
+
+The proposed recommendation pipeline consists of:
+
+1. Verify vehicle and charging data provenance.
+2. Exclude incompatible charging infrastructure.
+3. Check operating hours and access conditions.
+4. Estimate arrival battery state of charge.
+5. Exclude energy-infeasible candidates.
+6. Evaluate observed status and uncertainty.
+7. Evaluate alternative station reachability.
+8. Return primary and fallback recommendations.
+9. Reassess when meaningful changes occur.
+
+## 08. Mathematical Modeling
+
+Estimated travel energy:
+
+    E_route = distance / efficiency
+
+Estimated arrival SoC:
+
+    SoC_arrival = SoC_initial
+                  - 100 * E_route / E_usable
+
+Fallback feasibility condition:
+
+    E_remaining_A >= E_A_to_B + E_reserve
+
+These equations define a simplified design model.
+They do not establish real-world driving safety.
+
+## 09. Illustrative Scenario
+
+Assumed simulation inputs:
+
+| Variable | Value |
+|---|---:|
+| Initial battery SoC | 32% |
+| Usable battery capacity | 60 kWh |
+| Estimated efficiency | 5 km/kWh |
+| Distance to primary station | 18 km |
+| Additional fallback distance | 12 km |
+| Assumed reserve | 10% |
+
+Illustrative calculation:
+
+| Stage | Estimated result |
+|---|---:|
+| Energy consumed to Station A | 3.6 kWh |
+| Arrival SoC at Station A | 26% |
+| Additional energy to Station B | 2.4 kWh |
+| Arrival SoC at Station B | 22% |
+| Remaining margin above reserve | 12 percentage points |
+
+This is a hypothetical calculation, not
+a measurement from a real vehicle.
+
+Energy feasibility alone does not establish
+charging station availability.
+
+## 10. Data Engineering
+
+The design separates station-level metadata
+from individual charger observations.
+
+Three time concepts are distinguished:
+
+- status_changed_at
+- fetched_at
+- last_observed_at
+
+A successful API request does not establish
+that every charger has been recently observed.
+
+Unknown and incomplete information is
+represented explicitly.
+
+## 11. AI Development Strategy
+
+The initial recommendation system is designed
+as a deterministic rule-based engine.
+
+A future machine-learning model would estimate
+charger availability at the expected arrival time.
+
+Planned model evaluation includes:
+
+- State-transition probability baseline.
+- LightGBM comparison.
+- Chronological train-validation splitting.
+- Brier score.
+- Probability calibration.
+- Data leakage prevention.
+
+Charging availability and actual charging
+success are treated as distinct outcomes.
+
+No trained AI model or measured prediction
+accuracy is claimed at the current stage.
+
+## 12. Automotive UX and Safety
+
+The application design separates parked
+and driving-restricted interface states.
+
+Detailed comparison and configuration
+are intended for parked operation.
+
+In-motion information and navigation requests
+remain subject to platform policy and user approval.
+
+No vehicle motion control or physical charging
+equipment control is included.
+
+## 13. Reliability and Exception Handling
+
+The proposed exception policy covers:
+
+- Missing battery information.
+- Unsupported vehicle SDK capabilities.
+- Unavailable or stale location data.
+- Public API timeouts.
+- Incomplete charger observations.
+- No eligible charging station.
+- Insufficient fallback energy.
+- Navigation request failure.
+- Repeated recommendation changes.
+
+Unknown conditions are reported rather than
+converted into unsupported certainty.
+
+## 14. Technical Documentation
+
+- [Requirements](docs/REQUIREMENTS.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Algorithms](docs/ALGORITHMS.md)
+- [Data Engineering](docs/DATA_ENGINEERING.md)
+- [AI Model Design](docs/AI_MODEL.md)
+- [Vehicle Integration](docs/VEHICLE_INTEGRATION.md)
+- [Automotive UX](docs/UX_DESIGN.md)
+- [Engineering Decisions](docs/ENGINEERING_DECISIONS.md)
+- [Validation Plan](validation/TEST_PLAN.md)
+- [Development Roadmap](docs/ROADMAP.md)
+- [Limitations](docs/LIMITATIONS.md)
+- [Individual Contributions](CONTRIBUTIONS.md)
+
+## 15. Individual Contributions
+
+This independent project covers:
+
+- Product concept and problem definition.
+- Functional and non-functional requirements.
+- Automotive software architecture.
+- Mathematical energy modeling.
+- Charging recommendation algorithm design.
+- Data integration architecture.
+- AI modeling and evaluation strategy.
+- Vehicle SDK integration planning.
+- User interface and exception policy design.
+- Functional verification planning.
+- Technical documentation.
+
+## 16. Development Status
+
+The documented design milestone includes:
+
+- Technical design specification.
+- Application concept.
+- Proposed system architecture.
+- Mathematical recommendation model.
+- Data engineering design.
+- Interface concept.
+- Twelve planned validation scenarios.
+
+Application implementation, vehicle integration,
+live infrastructure data collection and AI model
+training remain separate development milestones.
+
+## 17. Related Engineering Projects
+
+- [Accessible Dial](https://github.com/Dohyunee22/Accessible-Dial)
+- [FPGA Digital Door Lock](https://github.com/Dohyunee22/FPGA-Digital-Door-Lock)
+
+---
+
+Independent Engineering Design Portfolio / 2026
+
+This repository is an independent technical
+design summary, not an official Hyundai Motor
+Group product or an approved driving tool.
