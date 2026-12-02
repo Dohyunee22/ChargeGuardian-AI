@@ -1,0 +1,2 @@
+BLOCKED: Gradle 8.7 or a generated Gradle wrapper is required.
+Exit code: 2

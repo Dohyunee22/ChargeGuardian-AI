@@ -1,0 +1,6 @@
+SYNTHETIC FIXTURE COMPARISON ONLY
+cases=1212, changed_choice=81
+nearest_eligible=Counts(selected=753, fallback=162, noCandidate=459)
+fallback_aware=Counts(selected=753, fallback=162, noCandidate=459)
+constructed_asymmetric_example: nearest=A, fallback=none; aware=B, fallback=A
+Both methods share eligibility constraints; no empirical success rate or real-driving result.

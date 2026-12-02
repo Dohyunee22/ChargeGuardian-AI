@@ -1,5 +1,38 @@
 # ChargeGuardian AI
 
+<!-- CHARGEGUARDIAN_ASSURANCE_R2 -->
+## Latest engineering portfolio — Assurance Lab r2
+
+**Automotive intelligence research · Kotlin / Android Automotive · graph algorithms · software assurance**
+
+The original November 2026 design has evolved through mock MVP, Engineering, Audited, GraphLab, Resilience and Assurance milestones. The current Android/API baseline is 0.4.0; r2 adds offline research and verification evidence without changing that baseline.
+
+| Area | Deliverable |
+|---|---|
+| Application | Native Kotlin/Compose source; stationary simulation only |
+| Algorithm | Eligibility, directional fallback, evidence-aware ranking and graph indexing |
+| Software reliability | Revision-bound state, strict local API contracts, regression and boundary checks |
+| Research | Synthetic availability experiment, comparator, common-domain and compound-case audits |
+| Verification | Archived 56 Kotlin groups + 27 API + 11 r1 + 12 r2 + 3 gate tests (109 total) |
+
+### Source and full technical documentation
+
+- [Complete latest application and research source](pleos-assurance-lab-r2/)
+- [Engineering portfolio and full development rationale](pleos-assurance-lab-r2/docs/ENGINEERING_PORTFOLIO.md)
+- [한국어 개발 종합 기록](pleos-assurance-lab-r2/docs/PORTFOLIO_KO.md)
+- [OEM public feature review and differentiation](pleos-assurance-lab-r2/docs/OEM_COMPARISON.md)
+- [Architecture](pleos-assurance-lab-r2/docs/ARCHITECTURE.md) · [Algorithms](pleos-assurance-lab-r2/docs/ALGORITHMS.md) · [Requirements](pleos-assurance-lab-r2/docs/REQUIREMENTS_TRACEABILITY.md)
+- [GraphLab comparison](pleos-assurance-lab-r2/docs/EXTENSION_REVIEW.md) · [Resilience](pleos-assurance-lab-r2/docs/RESILIENCE_RESEARCH.md) · [Assurance](pleos-assurance-lab-r2/docs/ASSURANCE_CASE.md)
+- [API contract](pleos-assurance-lab-r2/docs/API_CONTRACT.md) · [Prediction research](pleos-assurance-lab-r2/docs/AI_RESEARCH.md) · [UI plan](pleos-assurance-lab-r2/docs/UI_AND_PLEOS.md)
+- [Development history](pleos-assurance-lab-r2/docs/CHANGELOG.md) · [Release readiness](pleos-assurance-lab-r2/docs/RELEASE_READINESS.md) · [Archived host gate](pleos-assurance-lab-r2/validation/R2_HOST_GATE.txt)
+- [Project scope and responsibility](pleos-assurance-lab-r2/CONTRIBUTIONS.md)
+
+The archived tests establish only host behavior on synthetic inputs. Android APK build, lint, Pleos emulator acceptance, SDK/data integration and real-world validation are not completed. No actual charging success, vehicle control, safety certification, OEM affiliation or product release is claimed. Earlier design documentation below is retained as historical context.
+
+---
+<!-- END_CHARGEGUARDIAN_ASSURANCE_R2 -->
+
+
 ## Latest Research — Resilience Lab
 
 An extension of the ChargeGuardian AI project

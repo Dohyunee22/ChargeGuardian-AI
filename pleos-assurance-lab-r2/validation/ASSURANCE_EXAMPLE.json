@@ -1,0 +1,279 @@
+{
+  "data_mode": "SYNTHETIC_ONLY",
+  "excluded_primaries": [
+    {
+      "key": "D",
+      "reason": "UNKNOWN_DOMAIN"
+    }
+  ],
+  "findings": [
+    {
+      "cases": [
+        {
+          "excluded": [
+            [
+              "B",
+              "DOMAIN_UNAVAILABLE"
+            ],
+            [
+              "C",
+              "DOMAIN_UNAVAILABLE"
+            ],
+            [
+              "D",
+              "UNKNOWN_DOMAIN"
+            ]
+          ],
+          "scenario": "compound",
+          "survivors": []
+        },
+        {
+          "excluded": [
+            [
+              "C",
+              "NODE_UNAVAILABLE"
+            ],
+            [
+              "D",
+              "UNKNOWN_DOMAIN"
+            ]
+          ],
+          "scenario": "node-loss",
+          "survivors": [
+            "B"
+          ]
+        },
+        {
+          "excluded": [
+            [
+              "D",
+              "UNKNOWN_DOMAIN"
+            ]
+          ],
+          "scenario": "primary-only",
+          "survivors": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "excluded": [
+            [
+              "C",
+              "RESOURCE_LIMIT"
+            ],
+            [
+              "D",
+              "UNKNOWN_DOMAIN"
+            ]
+          ],
+          "scenario": "resource-stress",
+          "survivors": [
+            "B"
+          ]
+        },
+        {
+          "excluded": [
+            [
+              "B",
+              "DOMAIN_UNAVAILABLE"
+            ],
+            [
+              "D",
+              "UNKNOWN_DOMAIN"
+            ]
+          ],
+          "scenario": "shared-X",
+          "survivors": [
+            "C"
+          ]
+        }
+      ],
+      "covered": 4,
+      "minimum_options": 0,
+      "primary": "A",
+      "total": 5
+    },
+    {
+      "cases": [
+        {
+          "excluded": [
+            [
+              "C",
+              "DOMAIN_UNAVAILABLE"
+            ]
+          ],
+          "scenario": "compound",
+          "survivors": []
+        },
+        {
+          "excluded": [
+            [
+              "C",
+              "NODE_UNAVAILABLE"
+            ]
+          ],
+          "scenario": "node-loss",
+          "survivors": []
+        },
+        {
+          "excluded": [],
+          "scenario": "primary-only",
+          "survivors": [
+            "C"
+          ]
+        },
+        {
+          "excluded": [
+            [
+              "C",
+              "RESOURCE_LIMIT"
+            ]
+          ],
+          "scenario": "resource-stress",
+          "survivors": []
+        },
+        {
+          "excluded": [],
+          "scenario": "shared-X",
+          "survivors": [
+            "C"
+          ]
+        }
+      ],
+      "covered": 2,
+      "minimum_options": 0,
+      "primary": "B",
+      "total": 5
+    },
+    {
+      "cases": [
+        {
+          "excluded": [],
+          "scenario": "compound",
+          "survivors": []
+        },
+        {
+          "excluded": [],
+          "scenario": "node-loss",
+          "survivors": []
+        },
+        {
+          "excluded": [],
+          "scenario": "primary-only",
+          "survivors": []
+        },
+        {
+          "excluded": [],
+          "scenario": "resource-stress",
+          "survivors": []
+        },
+        {
+          "excluded": [],
+          "scenario": "shared-X",
+          "survivors": []
+        }
+      ],
+      "covered": 0,
+      "minimum_options": 0,
+      "primary": "C",
+      "total": 5
+    }
+  ],
+  "fixture": {
+    "budget": 7,
+    "edges": [
+      {
+        "cost": 2,
+        "source": "A",
+        "target": "B"
+      },
+      {
+        "cost": 3,
+        "source": "A",
+        "target": "C"
+      },
+      {
+        "cost": 1,
+        "source": "A",
+        "target": "D"
+      },
+      {
+        "cost": 2,
+        "source": "B",
+        "target": "C"
+      }
+    ],
+    "nodes": [
+      {
+        "domains": [
+          "X"
+        ],
+        "entry_cost": 2,
+        "key": "A"
+      },
+      {
+        "domains": [
+          "P",
+          "X"
+        ],
+        "entry_cost": 3,
+        "key": "B"
+      },
+      {
+        "domains": [
+          "Y"
+        ],
+        "entry_cost": 4,
+        "key": "C"
+      },
+      {
+        "domains": [],
+        "entry_cost": 3,
+        "key": "D"
+      }
+    ],
+    "reserve": 1,
+    "scenarios": [
+      {
+        "extra_cost": 0,
+        "failed_domains": [
+          "X",
+          "Y"
+        ],
+        "failed_nodes": [],
+        "key": "compound"
+      },
+      {
+        "extra_cost": 0,
+        "failed_domains": [],
+        "failed_nodes": [
+          "C"
+        ],
+        "key": "node-loss"
+      },
+      {
+        "extra_cost": 0,
+        "failed_domains": [],
+        "failed_nodes": [],
+        "key": "primary-only"
+      },
+      {
+        "extra_cost": 2,
+        "failed_domains": [],
+        "failed_nodes": [],
+        "key": "resource-stress"
+      },
+      {
+        "extra_cost": 0,
+        "failed_domains": [
+          "X"
+        ],
+        "failed_nodes": [],
+        "key": "shared-X"
+      }
+    ]
+  },
+  "fixture_sha256": "17f945a6bca84f33af23d92a68beecdfe085a6cfb645d18122e076306e6484e2",
+  "schema_version": 1
+}
