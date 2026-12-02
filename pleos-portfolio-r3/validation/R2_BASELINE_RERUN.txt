@@ -1,0 +1,133 @@
+PASS: report energy example
+PASS: primary and fallback
+PASS: connector and access filtering
+PASS: occupied primary
+PASS: stale observation
+PASS: offline suppresses recommendations
+PASS: missing vehicle
+PASS: no fallback
+PASS: low SOC
+PASS: invalid numeric inputs
+PASS: duplicate fixture identity
+PASS: repeatable ordering
+PASS: boundary reserve inclusive
+PASS: unknown status not promoted
+PASS: arrival closure
+PASS: location unavailable
+PASS: fault and future timestamp
+PASS: mixed charger status and connector
+PASS: fallback evaluated independent of origin
+PASS: fallback cumulative ETA
+PASS: old change time is not stale observation
+PASS: timestamp order and boundaries
+PASS: duplicate charger identity rejected
+PASS: bad route rejected
+PASS: empty charger array never inferred available
+PASS: non simulation rejected
+PASS: energy monotonicity
+PASS: all event and soc invariants
+PASS: state duplicate and stale
+PASS: state same revision conflict
+PASS: state invalid source
+PASS: preview invalidated after update
+PASS: input list mutation isolated
+PASS: uncertain data invalidates old result
+PASS: fallback energy specifically insufficient
+PASS: hysteresis retains valid nearby proposal
+PASS: directed fallback not inferred in reverse
+PASS: reserve and invalid revision boundaries
+PASS: preview rejects wrong station and revision
+PASS: route identities and clocks
+PASS: invalid station identifiers fail closed
+PASS: invalid station names and connector records
+PASS: invalid operating window
+PASS: oversized inputs rejected before state copying
+PASS: immutable snapshots and results
+PASS: direct result unaffected by caller mutation
+PASS: timestamp invalid clock even for direct call
+PASS: deterministic seeded permutations and nonfinite inputs
+PASS: 600 independent integer fixture reference comparisons
+PASS: continuous reserve threshold neighborhoods
+PASS: nonfinite vehicle fields independently rejected
+PASS: state revision exhaustion does not wrap silently
+PASS: preview cleared on conflict and invalid update
+PASS: sparse directed graph remains order invariant
+PASS: dense directed graph stress fixture
+PASS: comparative fixture study invariants
+ALL 56 CORE CHECK GROUPS PASSED
+test_all_events (backend.test_api.ContractChecks.test_all_events) ... ok
+test_ambiguous_framing (backend.test_api.ContractChecks.test_ambiguous_framing) ... ok
+test_body_limit_and_media_type (backend.test_api.ContractChecks.test_body_limit_and_media_type) ... ok
+test_busy (backend.test_api.ContractChecks.test_busy) ... ok
+test_chunked_limit (backend.test_api.ContractChecks.test_chunked_limit) ... ok
+test_contract_semantic_corruption (backend.test_api.ContractChecks.test_contract_semantic_corruption) ... ok
+test_declared_body_length (backend.test_api.ContractChecks.test_declared_body_length) ... ok
+test_event (backend.test_api.ContractChecks.test_event) ... ok
+test_example (backend.test_api.ContractChecks.test_example) ... ok
+test_health (backend.test_api.ContractChecks.test_health) ... ok
+test_invalid_empty_fixture_accounting (backend.test_api.ContractChecks.test_invalid_empty_fixture_accounting) ... ok
+test_invalid_engine_payload (backend.test_api.ContractChecks.test_invalid_engine_payload) ... ok
+test_invalid_nested_engine_result (backend.test_api.ContractChecks.test_invalid_nested_engine_result) ... ok
+test_invalid_source (backend.test_api.ContractChecks.test_invalid_source) ... ok
+test_missing_location (backend.test_api.ContractChecks.test_missing_location) ... ok
+test_occupied (backend.test_api.ContractChecks.test_occupied) ... ok
+test_outage (backend.test_api.ContractChecks.test_outage) ... ok
+test_process_failure_and_duplicate_response_key (backend.test_api.ContractChecks.test_process_failure_and_duplicate_response_key) ... ok
+test_range (backend.test_api.ContractChecks.test_range) ... ok
+test_raw_invalid_json (backend.test_api.ContractChecks.test_raw_invalid_json) ... ok
+test_real_capacity_contention_and_recovery (backend.test_api.ContractChecks.test_real_capacity_contention_and_recovery) ... ok
+test_receive_timeout (backend.test_api.ContractChecks.test_receive_timeout) ... ok
+test_strict_inputs (backend.test_api.ContractChecks.test_strict_inputs) ... ok
+test_thresholds_all_events (backend.test_api.ContractChecks.test_thresholds_all_events) ... ok
+test_timeout_releases_slot (backend.test_api.ContractChecks.test_timeout_releases_slot) ... ok
+test_unavailable (backend.test_api.ContractChecks.test_unavailable) ... ok
+test_utf8_and_overflow_inputs (backend.test_api.ContractChecks.test_utf8_and_overflow_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 12.958s
+
+OK
+{
+  "source": "SYNTHETIC_ONLY",
+  "seed": 20261202,
+  "train_n": 1399,
+  "test_n": 600,
+  "persistence": {
+    "n": 600,
+    "brier": 0.32,
+    "accuracy": 0.68
+  },
+  "transition_baseline": {
+    "n": 600,
+    "brier": 0.20169758857067935,
+    "accuracy": 0.6983333333333334
+  }
+}
+PASS: chronological split, deterministic synthetic data, metric bounds
+SYNTHETIC FIXTURE COMPARISON ONLY
+cases=1212, changed_choice=81
+nearest_eligible=Counts(selected=753, fallback=162, noCandidate=459)
+fallback_aware=Counts(selected=753, fallback=162, noCandidate=459)
+constructed_asymmetric_example: nearest=A, fallback=none; aware=B, fallback=A
+Both methods share eligibility constraints; no empirical success rate or real-driving result.
+test_budget_boundary (research.test_resilience.ResilienceChecks.test_budget_boundary) ... ok
+test_directionality (research.test_resilience.ResilienceChecks.test_directionality) ... ok
+test_empty (research.test_resilience.ResilienceChecks.test_empty) ... ok
+test_independent_domains (research.test_resilience.ResilienceChecks.test_independent_domains) ... ok
+test_invalid_graph (research.test_resilience.ResilienceChecks.test_invalid_graph) ... ok
+test_invalid_inputs (research.test_resilience.ResilienceChecks.test_invalid_inputs) ... ok
+test_maximum_graph (research.test_resilience.ResilienceChecks.test_maximum_graph) ... ok
+test_permutation_and_reference (research.test_resilience.ResilienceChecks.test_permutation_and_reference) ... ok
+test_shared_domain (research.test_resilience.ResilienceChecks.test_shared_domain) ... ok
+test_unknown_domain (research.test_resilience.ResilienceChecks.test_unknown_domain) ... ok
+test_unreachable_primary (research.test_resilience.ResilienceChecks.test_unreachable_primary) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.051s
+
+OK
+SYNTHETIC RESILIENCE LAB — abstract resource units, not a driving tool
+A: 6/6 enumerated cases; min alternatives=1; uncovered=()
+B: 4/6 enumerated cases; min alternatives=0; uncovered=('domain:network-x', 'domain:site-a')
+C: 0/6 enumerated cases; min alternatives=0; uncovered=('primary-only', 'domain:network-x', 'domain:network-y', 'domain:site-a', 'domain:site-b', 'domain:site-c')
+Coverage is not a probability or a measured reliability rate.

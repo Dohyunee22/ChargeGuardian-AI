@@ -1,7 +1,40 @@
 # ChargeGuardian AI
 
+<!-- CHARGEGUARDIAN_PORTFOLIO_R3 -->
+## Latest engineering portfolio — UI & SDK Preparation r3
+
+**Native Android laboratory prototype · Kotlin / Compose · software assurance · independent automotive research**
+
+The November 2026 technical proposal and earlier milestones are retained below. This is the latest integrated source and documentation release; the recommendation and API baseline remains 0.4.0.
+
+| Area | Deliverable |
+|---|---|
+| Presentation | Overview, Evidence, Compare and System pages; three palettes and responsive layout |
+| State consistency | Revision-bound presentation checks; stale or conflicting results withheld |
+| SDK preparation | Isolated dependency probe; official SDK coordinates documented; resolution pending |
+| Algorithms and research | Directed graph, fallback evaluation, common-domain and compound-case analysis |
+| Recorded host regression | 60 Kotlin groups + 27 HTTP tests + 11 resilience + 15 assurance/gate = 113 |
+
+### Latest source and documentation
+
+- [Complete r3 project](pleos-portfolio-r3/)
+- [UI and SDK audit](pleos-portfolio-r3/docs/R3_UI_SDK_AUDIT.md)
+- [SDK dependency probe](pleos-portfolio-r3/sdk-probe/)
+- [Engineering portfolio](pleos-portfolio-r3/docs/ENGINEERING_PORTFOLIO.md) · [한국어 개발 기록](pleos-portfolio-r3/docs/PORTFOLIO_KO.md)
+- [OEM comparison](pleos-portfolio-r3/docs/OEM_COMPARISON.md) · [Architecture](pleos-portfolio-r3/docs/ARCHITECTURE.md) · [Algorithms](pleos-portfolio-r3/docs/ALGORITHMS.md)
+- [Requirements](pleos-portfolio-r3/docs/REQUIREMENTS_TRACEABILITY.md) · [API contract](pleos-portfolio-r3/docs/API_CONTRACT.md)
+- [Resilience](pleos-portfolio-r3/docs/RESILIENCE_RESEARCH.md) · [Assurance](pleos-portfolio-r3/docs/ASSURANCE_CASE.md) · [Release readiness](pleos-portfolio-r3/docs/RELEASE_READINESS.md)
+- [Development history](pleos-portfolio-r3/docs/CHANGELOG.md) · [Contribution scope](pleos-portfolio-r3/CONTRIBUTIONS.md)
+- [Archived r3 regression log](pleos-portfolio-r3/validation/R3_HOST_REGRESSION.txt) · [Environment preflight](pleos-portfolio-r3/validation/R3_ENVIRONMENT_PREFLIGHT.txt)
+
+Simulation-only stationary laboratory source. Android APK compilation, lint, SDK artifact resolution, SDK API integration, emulator acceptance and real-world validation remain pending. No product release, real driving guidance or safety certification is claimed. Earlier milestones remain historical evidence, not separate current releases.
+
+---
+<!-- END_CHARGEGUARDIAN_PORTFOLIO_R3 -->
+
+
 <!-- CHARGEGUARDIAN_ASSURANCE_R2 -->
-## Latest engineering portfolio — Assurance Lab r2
+## Historical engineering portfolio — Assurance Lab r2
 
 **Automotive intelligence research · Kotlin / Android Automotive · graph algorithms · software assurance**
 

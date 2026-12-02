@@ -1,0 +1,7 @@
+# AI research direction
+
+Research objective: predict observed charger availability at an arrival horizon using status duration, time/day, current state, charger power, station size and observation freshness. This is different from predicting successful charging sessions. Historical, time-ordered observations are needed; actual success labels require independently collected consented outcomes. No real training dataset is included or validated.
+
+The included isolated experiment generates a seeded binary synthetic state-transition sequence with an invented peak-period effect. It fits smoothed conditional frequencies P(next available | current state, synthetic peak flag) on the first 1399 rows, embargoes one row, and evaluates on 600 later rows. A persistence baseline uses the current state. Brier score = mean squared probability error; accuracy = proportion of thresholded predictions matching labels. Results measure only this constructed dataset, not real charging or deployment effectiveness. The experiment is reproducible; it exports no trained model to the app.
+
+Next research milestones: actual data access approval, time-aware data schema, leakage-safe horizon targets, per-station/date holdouts, calibrated state-transition baseline, LightGBM comparison, Brier score and reliability diagram, uncertainty intervals, failure analysis, dataset/version audit. No probability should be surfaced until appropriate validation.

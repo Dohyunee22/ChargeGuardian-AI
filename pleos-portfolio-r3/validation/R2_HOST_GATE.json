@@ -1,0 +1,20 @@
+{
+  "android_build": "NOT_VERIFIED_BY_GATE",
+  "host_gate": "PASS",
+  "pleos_emulator": "NOT_VERIFIED_BY_GATE",
+  "schema_version": 1,
+  "scope": "OFFLINE_SYNTHETIC_HOST_ONLY",
+  "stages": [
+    {
+      "exit_code": 0,
+      "stage": "package",
+      "status": "PASS"
+    },
+    {
+      "exit_code": 0,
+      "stage": "host_regression",
+      "status": "PASS"
+    }
+  ],
+  "vehicle_release": "NOT_AUTHORIZED"
+}

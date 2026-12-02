@@ -1,0 +1,7 @@
+r3 environment preflight
+Android compile/lint:
+BLOCKED: Gradle 8.7 or a generated Gradle wrapper is required.
+exit=2
+Independent SDK dependency probe:
+BLOCKED: installed Gradle 8.7 required for independent SDK probe.
+exit=2
