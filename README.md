@@ -1,5 +1,22 @@
 # ChargeGuardian AI
 
+<!-- CG_BROWSER_DEMO -->
+## Runtime demonstration — Browser Lab
+
+**Automotive Intelligence · r3 Kotlin fixture outputs · offline simulation**
+
+![ChargeGuardian dark overview](browser-demo/screenshots/01-overview-dark.png)
+
+![ChargeGuardian white overview](browser-demo/screenshots/04-overview-white.png)
+
+[Evidence screen](browser-demo/screenshots/02-evidence.png) · [Policy comparison](browser-demo/screenshots/03-comparison.png) · [Mobile high contrast](browser-demo/screenshots/05-mobile-contrast.png)
+
+[Browser demo source and run instructions](browser-demo/README.md) · [Browser test results](browser-demo/BROWSER_TEST_RESULTS.txt)
+
+These are actual Chromium captures of a separate offline browser demo using 1,212 exported Kotlin fixture results. They are not native Android or Pleos emulator captures. Actual platform integration and APK validation remain pending.
+<!-- END_CG_BROWSER_DEMO -->
+
+
 <!-- CHARGEGUARDIAN_PORTFOLIO_R3 -->
 ## Latest engineering portfolio — UI & SDK Preparation r3
 
