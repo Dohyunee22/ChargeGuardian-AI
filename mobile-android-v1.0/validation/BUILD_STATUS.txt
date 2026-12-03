@@ -1,0 +1,3 @@
+PASS: Manifest XML and INTERNET-only permission policy; no automotive required feature; API 37 source configuration.
+PASS: Host logs 60 core + 13 mobile checks.
+NOT RUN: Gradle dependency resolution, Android compilation, lint, APK, Android 17 device tests, external service requests.

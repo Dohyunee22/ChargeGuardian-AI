@@ -1,5 +1,33 @@
 # ChargeGuardian AI
 
+<!-- CG_MOBILE_V1 -->
+## Connected Intelligence — Android Mobile v1.0
+
+Native Android research application for offline vehicle simulation and read-only online data exploration. The mobile application is separate from the Pleos Automotive prototype and browser demonstration.
+
+| Engineering component | Implementation scope |
+|---|---|
+| Vehicle input | Manual SoC, usable capacity, efficiency, reserve, consumption multiplier and connector type |
+| Simulation | On-device Kotlin engine, 12 synthetic scenarios, fallback evaluation |
+| Station directory | User-selected public city-centre areas, OpenStreetMap/Overpass, exact connector-tag matching |
+| Regional weather | Open-Meteo model data; independent from synthetic energy estimates |
+| Interface | Dark, White and High Contrast themes; mobile scroll layout |
+| Privacy | No GPS permission, no embedded API credentials, no vehicle-control APIs |
+| Platform | API 37 target configuration, minSdk 28; Android build and device acceptance pending |
+
+**Recorded host validation:** 60 core check groups and 13 mobile check groups passed. The current macOS build attempt has verified JDK 17 but stopped before Android compilation because the SDK Command-line Tools are not installed or not detected. No APK or device acceptance is claimed.
+
+- [Mobile source and build instructions](mobile-android-v1.0/README.md)
+- [Data boundary and privacy](mobile-android-v1.0/docs/DATA_AND_PRIVACY.md)
+- [Device acceptance checklist](mobile-android-v1.0/docs/ACCEPTANCE.md)
+- [Recorded host test results](mobile-android-v1.0/validation/CORE_RESULTS.txt)
+- [Build status](mobile-android-v1.0/validation/BUILD_STATUS.txt)
+- [macOS APK build helper (requires original source ZIP)](mobile-android-v1.0/scripts/build-apk-from-archive-macos.sh)
+
+Map directory metadata does not establish charger availability, actual driving range, or verified compatibility. Use the research simulator only in a non-driving setting. Native Android/Pleos execution and live service integration require separate validation.
+<!-- END_CG_MOBILE_V1 -->
+
+
 <!-- CG_BROWSER_DEMO -->
 ## Runtime demonstration — Browser Lab
 
