@@ -4,7 +4,7 @@
 
 ## 문제 정의와 차별화
 
-충전소 검색 시점과 도착 시점 사이의 상태 변화, 호환성, 접근 조건, 데이터 불확실성 및 첫 번째 충전 실패 이후의 대응을 함께 분석하는 것이 기획의 핵심이다. Arrival-Aware Availability, Fallback-Aware Routing, Context-Aware Replanning, Evidence-Aware Explanation의 네 가지 원칙을 따른다. 필수 조건을 먼저 평가하고 불확실한 정보를 숨기지 않는다. 현대차에 이미 공개된 최소 도착 잔량 설정과 예상 잔량 표시는 차별화 기능으로 주장하지 않는다. 타 제조사의 공개 기능을 비교하여 복합 장애 시나리오의 증거 기반 커버리지 연구로 범위를 좁혔다. [제조사 비교 및 출처](OEM_COMPARISON.md).
+충전소 검색 시점과 도착 시점 사이의 상태 변화, 호환성, 접근 조건, 데이터 불확실성 및 첫 번째 충전 실패 이후의 대응을 함께 분석하는 것이 목표이다. Arrival-Aware Availability, Fallback-Aware Routing, Context-Aware Replanning, Evidence-Aware Explanation의 네 가지 원칙을 따른다. 현대차에 이미 공개된 최소 도착 잔량 설정과 예상 잔량 표시는 차별화 기능으로 주장하지 않는다. 타 제조사의 공개 기능을 비교하여 복합 장애 시나리오의 증거 기반 커버리지 연구로 범위를 좁혔다. [제조사 비교 및 출처](OEM_COMPARISON.md).
 
 ## 개발 이력
 
